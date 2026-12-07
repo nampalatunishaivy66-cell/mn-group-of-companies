@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact & Quotes | Hood Concretes & MN Cleaning</title>
+<meta name="claude:search" content="Contact page for a Kampala construction and cleaning business. Visitors pick construction or cleaning, fill in a short quote form that opens WhatsApp with the message written, or call either number or email. Blue, yellow, charcoal and peach styling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span class="hide-sm"><b>Hood Concretes</b> &amp; <b>MN Cleaning Services</b> · Kampala, Uganda</span>
+  <span>Calls &amp; WhatsApp: <a href="tel:+256753770969">0753 770 969</a> · <a href="tel:+256757660877">0757 660 877</a></span>
+</div></div>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Home">
+      <img src="logo.png" alt="Hood Concretes logo" width="91" height="52">
+      <span class="mn" aria-hidden="true">MN</span>
+      <span class="t">Hood Concretes<small>&amp; MN Cleaning Services</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main">
+      <a href="index.html">Home</a><a href="construction.html">Construction</a><a href="cleaning.html">Cleaning</a><a href="projects.html">Projects</a>
+      <a class="btn btn-yellow" href="contact.html" aria-current=page>Get a quote</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<style>
+.ccards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.ccard{background:#fff;border-radius:8px;padding:24px;border-top:8px solid var(--blue);display:grid;gap:10px;align-content:start;min-width:0}
+.ccard.pe{border-top-color:var(--peach)}
+.ccard b.big{font-family:var(--display);font-size:2.1rem;letter-spacing:.03em;color:var(--blue-deep);line-height:1}
+.ccard .row{display:flex;gap:8px;flex-wrap:wrap}
+.ccard .mini.call-b{border-color:var(--blue)}
+.ccard small{color:var(--muted)}
+.preview{white-space:pre-wrap;background:var(--concrete);border-left:4px solid var(--wa);padding:12px 14px;border-radius:4px;font-size:.92rem;color:var(--ink)}
+.faq{display:grid;gap:10px;margin-top:30px}
+.faq details{background:#fff;border-radius:6px;padding:16px 20px;border-left:5px solid var(--yellow)}
+.faq details:nth-child(even){border-left-color:var(--peach)}
+.faq summary{font-family:var(--display);font-weight:700;font-size:1.25rem;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;color:var(--blue-deep)}
+.faq p{margin-top:10px;color:var(--muted)}
+</style>
+<section class="hero page-hero">
+  <video class="bg" autoplay muted loop playsinline preload="auto" poster="service.jpg" aria-hidden="true" data-bg><source src="service.mp4" type="video/mp4"></video>
+  <div class="wrap">
+    <p class="eyebrow">Free quotes</p>
+    <h1>Let's talk about your <em>project</em></h1>
+    <p class="lead">Call us, or send your request on WhatsApp in under a minute. Both numbers take calls and WhatsApp for construction and cleaning.</p>
+  </div>
+</section>
+<div class="hazard mix" aria-hidden="true"></div>
+
+<section class="bg-concrete">
+  <div class="wrap cgrid">
+    <div>
+      <p class="eyebrow">Reach us directly</p>
+      <h2>Call, WhatsApp or email</h2>
+      <div class="ccards" style="margin-top:28px">
+        <div class="ccard"><small>Line 1 · Calls &amp; WhatsApp</small><b class="big">0753 770 969</b>
+          <div class="row"><a class="mini call-b" href="tel:+256753770969">Call</a><a class="mini wa-b" href="https://wa.me/256753770969?text=Hello%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener">WhatsApp</a></div></div>
+        <div class="ccard"><small>Line 2 · Calls &amp; WhatsApp</small><b class="big">0757 660 877</b>
+          <div class="row"><a class="mini call-b" href="tel:+256757660877">Call</a><a class="mini wa-b" href="https://wa.me/256757660877?text=Hello%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener">WhatsApp</a></div></div>
+        <div class="ccard pe" style="grid-column:1/-1"><small>Email · MN Cleaning Services</small><b class="big" style="font-size:1.5rem;word-break:break-all">mncleaningservices21@gmail.com</b>
+          <div class="row"><a class="mini mail-b" href="mailto:mncleaningservices21@gmail.com?subject=Quote%20request">Send email</a></div></div>
+        <div class="ccard" style="grid-column:1/-1;border-top-color:var(--yellow)"><small>Yard &amp; office</small><b class="big" style="font-size:1.6rem">Kampala, Uganda</b><small>Visit the yard to see our blocks before you buy. Call ahead and we will guide you in.</small></div>
+      </div>
+    </div>
+    <form class="q" id="quote" novalidate>
+      <h3>Request a quote on WhatsApp</h3>
+      <div class="seg" role="radiogroup" aria-label="What do you need?">
+        <label><input type="radio" name="div" value="construction" checked><span>Construction</span></label>
+        <label><input type="radio" name="div" value="cleaning" class="c"><span>Cleaning</span></label>
+      </div>
+      <label>Your name<input name="nm" type="text" autocomplete="name" placeholder="e.g. Sarah"></label>
+      <label>Service<select name="sv"></select></label>
+      <label>Quantity or size of the job<input name="qt" type="text" placeholder="e.g. 2,000 blocks, or a 4-bedroom house"></label>
+      <label>Location<input name="loc" type="text" placeholder="e.g. Kira, Wakiso"></label>
+      <label>Send to<select name="to"><option value="256753770969">0753 770 969</option><option value="256757660877">0757 660 877</option></select></label>
+      <div><small>Your message:</small><div class="preview" aria-live="polite"></div></div>
+      <a class="btn btn-wa send" href="https://wa.me/256753770969" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> Open WhatsApp with my request</a>
+      <small>This opens WhatsApp with your message filled in. Nothing is sent until you press send there. If WhatsApp doesn't open, message <b>0753 770 969</b> or <b>0757 660 877</b> directly.</small>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Questions</p>
+    <h2>Before you call</h2>
+    <div class="faq">
+      <details><summary>Do you deliver blocks?</summary><p>Yes. Tell us your location and quantity and we include delivery in your quote. For large jobs we can also make blocks on your site.</p></details>
+      <details><summary>Can you clean after my building is finished?</summary><p>Yes. Post-construction cleaning is our speciality: cement splash, dust, paint drops, windows and floors, so you can move in.</p></details>
+      <details><summary>Do you give bulk discounts?</summary><p>Bulk orders are welcome and priced fairly. Ask for a quote with your full quantity.</p></details>
+      <details><summary>Can I book a regular cleaning contract?</summary><p>Yes, for homes, offices, compounds and garbage collection. Weekly or monthly schedules are available.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<div class="hazard mix" aria-hidden="true"></div>
+<footer class="site">
+  <div class="wrap fcols">
+    <div>
+      <div class="logos"><img src="logo.png" alt="Hood Concretes logo" width="98" height="56"><span class="mn">MN</span></div>
+      <p>Concrete blocks, pavers and kerbstones made in our Kampala yard, and the cleaning team that leaves every site spotless.</p>
+    </div>
+    <div>
+      <h4>Construction</h4>
+      <ul><li><a href="construction.html#services">Concrete blocks</a></li><li><a href="construction.html#services">Pavers &amp; kerbstones</a></li><li><a href="construction.html#services">On-site production</a></li><li><a href="construction.html#how">How we work</a></li></ul>
+    </div>
+    <div>
+      <h4>Cleaning</h4>
+      <ul><li><a href="cleaning.html#services">Post-construction</a></li><li><a href="cleaning.html#services">Home &amp; office</a></li><li><a href="cleaning.html#services">Garbage &amp; compound</a></li><li><a href="cleaning.html#machines">Our machines</a></li></ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+256753770969">0753 770 969</a> · <a href="https://wa.me/256753770969" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="tel:+256757660877">0757 660 877</a> · <a href="https://wa.me/256757660877" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:mncleaningservices21@gmail.com">mncleaningservices21@gmail.com</a></li>
+        <li>Kampala, Uganda</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap fbottom">
+    <span>© 2026 Hood Concretes &amp; MN Cleaning Services</span>
+    <span class="slogan">Built on strength. <i>Your hygiene task force.</i></span>
+  </div>
+</footer>
+<a class="fab" href="https://wa.me/256753770969?text=Hello%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp us</span></a>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Hood Concretes & MN Cleaning</title>
+<meta name="claude:search" content="Project gallery for a Kampala block maker and cleaning company: a filterable grid of portrait video tiles of block making, wall building and cleaning jobs that open in a video player. Similar to a contractor portfolio page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span class="hide-sm"><b>Hood Concretes</b> &amp; <b>MN Cleaning Services</b> · Kampala, Uganda</span>
+  <span>Calls &amp; WhatsApp: <a href="tel:+256753770969">0753 770 969</a> · <a href="tel:+256757660877">0757 660 877</a></span>
+</div></div>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Home">
+      <img src="logo.png" alt="Hood Concretes logo" width="91" height="52">
+      <span class="mn" aria-hidden="true">MN</span>
+      <span class="t">Hood Concretes<small>&amp; MN Cleaning Services</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">Menu</button>
+    <nav class="main" id="mainnav" aria-label="Main">
+      <a href="index.html">Home</a><a href="construction.html">Construction</a><a href="cleaning.html">Cleaning</a><a href="projects.html" aria-current=page>Projects</a>
+      <a class="btn btn-yellow" href="contact.html">Get a quote</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.filters button{font-family:var(--display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:1.05rem;padding:9px 18px;border-radius:99px;border:2px solid var(--blue-deep);background:#fff;color:var(--blue-deep);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--blue-deep);color:var(--yellow)}
+.filters button.c{border-color:var(--char);color:var(--char)}
+.filters button.c[aria-pressed=true]{background:var(--char);color:var(--peach)}
+.feature-proj{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0;border-radius:10px;overflow:hidden;background:var(--blue-deep);color:#fff;margin-top:40px}
+.feature-proj img{width:100%;height:100%;object-fit:cover;min-height:320px}
+.feature-proj .in{padding:clamp(26px,4vw,48px);display:grid;gap:14px;align-content:center}
+.feature-proj h2{color:#fff}
+.feature-proj p{color:#DCE8F6}
+@media (max-width:860px){.feature-proj{grid-template-columns:1fr}}
+</style>
+<section class="hero page-hero">
+  <video class="bg" autoplay muted loop playsinline preload="auto" poster="m3.jpg" aria-hidden="true" data-bg><source src="m3.mp4" type="video/mp4"></video>
+  <div class="wrap">
+    <p class="eyebrow">Our projects</p>
+    <h1>Work we're <em>proud</em> of</h1>
+    <p class="lead">Blocks made in our yard, walls raised across Kampala, and sites cleaned and handed over. Tap any video to watch.</p>
+  </div>
+</section>
+<div class="hazard mix" aria-hidden="true"></div>
+<section>
+  <div class="wrap">
+    <div class="feature-proj">
+      <img src="work-still.jpg" alt="Neat stacks of hollow blocks forming a wall at a customer's compound" loading="lazy">
+      <div class="in">
+        <span class="eyebrow" style="color:var(--yellow)">Featured</span>
+        <h2>Compound wall, Kampala</h2>
+        <p>Hollow blocks supplied straight from our yard and stacked on site for a residential boundary wall. Fast delivery, fair bulk price, clean site at handover.</p>
+        <p><button class="btn btn-yellow" type="button" data-video="work.mp4">Watch video</button></p>
+      </div>
+    </div>
+    <div class="head-row" style="margin-top:60px">
+      <div><p class="eyebrow">Gallery</p><h2>Videos from the field</h2></div>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="construction" aria-pressed="false">Construction</button>
+      <button type="button" class="c" data-filter="cleaning" aria-pressed="false">Cleaning</button>
+    </div>
+    <div class="vgrid">
+      <button class="vtile wide" type="button" data-video="m3.mp4" data-cat="construction" aria-label="Play video: Structures that last"><img src="m3.jpg" alt=""><span class="play"></span><span class="cap"><small>Boundary wall</small><b>Structures that last</b></span></button>
+      <button class="vtile" type="button" data-video="m2.mp4" data-cat="construction" aria-label="Play video: Our block-making team"><img src="m2.jpg" alt=""><span class="play"></span><span class="cap"><small>Yard</small><b>Our block-making team</b></span></button>
+      <button class="vtile" type="button" data-video="m5.mp4" data-cat="construction" aria-label="Play video: Block machine on site"><img src="m5.jpg" alt=""><span class="play"></span><span class="cap"><small>On-site production</small><b>Block machine on site</b></span></button>
+      <button class="vtile" type="button" data-video="m7.mp4" data-cat="construction" aria-label="Play video: Site visit &amp; planning"><img src="m7.jpg" alt=""><span class="play"></span><span class="cap"><small>Customer service</small><b>Site visit &amp; planning</b></span></button>
+      <button class="vtile" type="button" data-video="product.mp4" data-cat="construction" aria-label="Play video: Blocks cured &amp; ready"><img src="product.jpg" alt=""><span class="play"></span><span class="cap"><small>Products</small><b>Blocks cured &amp; ready</b></span></button>
+      <button class="vtile" type="button" data-video="service.mp4" data-cat="construction" aria-label="Play video: Checking quality with a client"><img src="service.jpg" alt=""><span class="play"></span><span class="cap"><small>Customer service</small><b>Checking quality with a client</b></span></button>
+      <div class="slot" data-cat="cleaning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg><b>Post-construction clean-up</b><small>Video coming soon</small></div>
+      <div class="slot" data-cat="cleaning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg><b>Office deep clean</b><small>Video coming soon</small></div>
+      <div class="slot" data-cat="cleaning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg><b>Compound &amp; pressure wash</b><small>Video coming soon</small></div>
+      <div class="slot" data-cat="cleaning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg><b>Car wash</b><small>Video coming soon</small></div>
+    </div>
+  </div>
+</section>
+<div class="lb" role="dialog" aria-modal="true" aria-label="Video player"><button type="button">Close ✕</button><video controls playsinline></video></div>
+<div class="hazard" aria-hidden="true"></div>
+<section class="contact">
+  <video class="bg" autoplay muted loop playsinline preload="metadata" poster="work.jpg" aria-hidden="true" data-bg><source src="work.mp4" type="video/mp4"></video>
+  <div class="wrap cgrid">
+    <div>
+      <p class="eyebrow">Call for a free quote</p>
+      <h2>Let's build on <em>strength</em></h2>
+      <p>Call or message us on WhatsApp. Tell us what you need and where, and we will come back with a clear quote.</p>
+    </div>
+    <div><div class="numbers"><div class="num"><b>0753 770 969</b><span><a class="mini call-b" href="tel:+256753770969">Call</a><a class="mini wa-b" href="https://wa.me/256753770969?text=Hello%20Hood%20Concretes%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener">WhatsApp</a></span></div><div class="num"><b>0757 660 877</b><span><a class="mini call-b" href="tel:+256757660877">Call</a><a class="mini wa-b" href="https://wa.me/256757660877?text=Hello%20Hood%20Concretes%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener">WhatsApp</a></span></div></div>
+      <p style="margin-top:20px"><a class="btn btn-yellow arrow" href="contact.html">Build my quote</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<div class="hazard mix" aria-hidden="true"></div>
+<footer class="site">
+  <div class="wrap fcols">
+    <div>
+      <div class="logos"><img src="logo.png" alt="Hood Concretes logo" width="98" height="56"><span class="mn">MN</span></div>
+      <p>Concrete blocks, pavers and kerbstones made in our Kampala yard, and the cleaning team that leaves every site spotless.</p>
+    </div>
+    <div>
+      <h4>Construction</h4>
+      <ul><li><a href="construction.html#services">Concrete blocks</a></li><li><a href="construction.html#services">Pavers &amp; kerbstones</a></li><li><a href="construction.html#services">On-site production</a></li><li><a href="construction.html#how">How we work</a></li></ul>
+    </div>
+    <div>
+      <h4>Cleaning</h4>
+      <ul><li><a href="cleaning.html#services">Post-construction</a></li><li><a href="cleaning.html#services">Home &amp; office</a></li><li><a href="cleaning.html#services">Garbage &amp; compound</a></li><li><a href="cleaning.html#machines">Our machines</a></li></ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+256753770969">0753 770 969</a> · <a href="https://wa.me/256753770969" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="tel:+256757660877">0757 660 877</a> · <a href="https://wa.me/256757660877" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:mncleaningservices21@gmail.com">mncleaningservices21@gmail.com</a></li>
+        <li>Kampala, Uganda</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap fbottom">
+    <span>© 2026 Hood Concretes &amp; MN Cleaning Services</span>
+    <span class="slogan">Built on strength. <i>Your hygiene task force.</i></span>
+  </div>
+</footer>
+<a class="fab" href="https://wa.me/256753770969?text=Hello%2C%20I%20would%20like%20a%20quote." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span>WhatsApp us</span></a>
+<script src="site.js"></script>
+</body>
+</html>
